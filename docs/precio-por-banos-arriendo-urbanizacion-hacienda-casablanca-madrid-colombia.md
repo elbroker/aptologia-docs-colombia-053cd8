@@ -1,0 +1,15 @@
+# Arriendo en Urbanizacion-hacienda-casablanca, Madrid (Colombia) según el número de baños: el m² va de $ 33.459 (3 baños o más) a $ 38.800 (1 baño) (diciembre de
+
+Precio de arriendo por m² en Urbanizacion-hacienda-casablanca, Madrid (Colombia) según el número de baños, con 185 avisos únicos con área (diciembre de 2026). El grupo más caro (1 baño) cuesta 1,2 veces por m² el más barato (3 baños o más). Datos en CSV y JSON (CC BY 4.0).
+
+## Datos abiertos, explicados
+
+- 3 baños o más: $ 33.459/m², mediana $ 4.522.500 (n = 40).
+- 1 baño: $ 38.800/m², mediana $ 1.700.000 (n = 83).
+- 2 baños: $ 36.974/m², mediana $ 2.672.500 (n = 62).
+
+**Muestra:** 185 avisos únicos. Solo se publica una cifra si tiene al menos 30 avisos (100 para ciudades y países en los indicadores generales).
+
+**Estudio completo con datos descargables (CSV y JSON, CC BY 4.0):** [https://www.aptologia.com/estudios/precio-por-banos-arriendo-urbanizacion-hacienda-casablanca-madrid-colombia](https://www.aptologia.com/estudios/precio-por-banos-arriendo-urbanizacion-hacienda-casablanca-madrid-colombia)
+
+Fuente: Aptología, estudio original con datos abiertos · [Metodología](https://www.aptologia.com/datos/metodologia) · [Más estudios](https://www.aptologia.com/estudios)
