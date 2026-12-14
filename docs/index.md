@@ -1,4 +1,4 @@
-# Estudios de vivienda: Colombia — Aptología (821 estudios)
+# Estudios de vivienda: Colombia — Aptología (822 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -780,6 +780,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Barranquilla (Colombia) semana a semana: la mediana subió 2,9 % desde el 29 de octubre (diciembre de 2026)](serie-semanal-venta-barranquilla-colombia.md) — estudio: <https://www.aptologia.com/estudios/serie-semanal-venta-barranquilla-colombia>
 - [Venta en Barranquilla (Colombia) vs San Miguel (Argentina): Barranquilla (Colombia) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-barranquilla-co-vs-san-miguel-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-barranquilla-co-vs-san-miguel-ar>
 - [Venta en Barranquilla (Colombia) vs Temuco (Chile): Temuco (Chile) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-barranquilla-co-vs-temuco-cl.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-barranquilla-co-vs-temuco-cl>
+- [Venta en Bogotá (Colombia) vs José C. Paz (Argentina): Bogotá (Colombia) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-bogota-co-vs-jose-c-paz-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bogota-co-vs-jose-c-paz-ar>
 - [Venta en Bucaramanga (Colombia) vs Maple Ridge (Canadá): Maple Ridge (Canadá) es 5,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-bucaramanga-co-vs-maple-ridge-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-maple-ridge-ca>
 - [Venta en Bucaramanga (Colombia) vs Mogi das Cruzes (Brasil): Mogi das Cruzes (Brasil) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-bucaramanga-co-vs-mogi-das-cruzes-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-mogi-das-cruzes-br>
 - [Venta en Bucaramanga (Colombia) vs Santa Rosa (Brasil): Bucaramanga (Colombia) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-bucaramanga-co-vs-santa-rosa-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-santa-rosa-br>
